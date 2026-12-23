@@ -1,0 +1,22 @@
+# ---- Your channel ----
+brand: "Ligne B2"            # shown in the corner of every video. Change it to your channel name
+follow_line: "Follow for the full line, from A0 to B2."
+
+# ---- Posting times ----
+timezone: Asia/Kolkata
+post_times: ["08:30", "13:00", "19:30"]   # one lesson per time: 3 times = 3 posts a day, delete one for 2
+
+# ---- Where to post ----  (Buffer's free plan allows 3 channels)
+platforms: [youtube, instagram, tiktok]
+label_as_ai: true            # tells the platforms that the voice is computer-made
+
+# ---- Voice ----
+voice:
+  engine: kokoro             # free and open source, runs on GitHub's machine
+  french: ff_siwis
+  english: af_heart
+  french_speed: 0.92
+  slow_speed: 0.68           # the "repeat after me" pass
+  english_speed: 1.05
+music_volume: 0              # voice only. Use 0.05 to 0.10 if you ever want soft music behind it
+hashtags: "#learnfrench #french #frenchlesson #languagelearning"
